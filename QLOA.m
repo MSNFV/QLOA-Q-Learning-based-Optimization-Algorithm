@@ -19,7 +19,7 @@ bestStar=Parameter.best;
 VarMin=VarMin.*ones(1,nVar);
 VarMax=VarMax.*ones(1,nVar);
 
-DisplayResults=0;
+%DisplayResults=0;
 if isempty(Parameter.nPop) || Parameter.nPop==0
     Parameter.nPop=70;
 end
